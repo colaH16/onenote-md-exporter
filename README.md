@@ -4,6 +4,8 @@
 
 1단계는 Markdown 변환이 아니라 **OneNote 페이지의 Graph HTML, 자유 배치 좌표, 이미지, 첨부파일과 계층을 빠짐없이 로컬에 보존하는 것**입니다. Markdown은 이 원본을 검증한 다음 별도 단계에서 생성합니다.
 
+[OneNote Markdown Exporter 소개 · cola16](https://dev.cola16.app/#onenote)
+
 > 이 저장소에는 exporter 코드만 보관합니다. 실제 노트, 첨부파일, 인증 정보와 노트북 선택 정보가 담긴 `.local-config/`는 `.gitignore`에 포함되어 있습니다.
 
 ## 보존 계층
